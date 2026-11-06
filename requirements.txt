@@ -1,0 +1,9 @@
+torch>=2.1
+transformers>=4.44
+sentencepiece
+pandas
+numpy
+scikit-learn
+scipy
+statsmodels
+matplotlib
