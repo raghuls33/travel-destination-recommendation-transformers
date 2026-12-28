@@ -1,11 +1,29 @@
-# Travel destination recommendation with transformer models
+# Travel destination recommendation: comparing BERT with RoBERTa, T5, GPT and LLaMA
 
-**The results and the report that were on this page have been removed (28 December 2026).**
+Final-year Core Project, B.Tech Artificial Intelligence and Data Science,
+Saveetha School of Engineering (SIMATS), Chennai, India.
 
-An earlier version listed accuracy figures for BERT, RoBERTa, T5, GPT and LLaMA. There are no training
-logs, notebooks or dataset source to support those figures, so please do not use or cite them.
+- **Student:** Raghul Sairam
+- **Supervisor:** Dr. R. Balamanigandan
+- **Topic:** which transformer language model suits travel destination recommendation from user reviews
+- **Posters:** four posters at Tech Star Summit 2026 (SIMATS), one for each comparison with BERT
 
-## What is here now
+## Please note
+
+This project was prepared with AI help. **Its results are not verified:** there are no training logs, notebooks
+or dataset source, so the accuracy figures and the report were removed on 28 December 2026. Please do not use
+or cite earlier versions.
+
+## Posters
+
+| Poster | Comparison |
+| --- | --- |
+| 1 | BERT and RoBERTa |
+| 2 | BERT and T5 |
+| 3 | BERT and GPT |
+| 4 | BERT and LLaMA |
+
+## Files
 
 | File | What it is |
 | --- | --- |
@@ -14,3 +32,8 @@ logs, notebooks or dataset source to support those figures, so please do not use
 | `requirements.txt` | Python packages the scripts need |
 
 The scripts were written with AI assistance in November 2026. No results have been produced with them.
+
+## New experiment
+
+A new, smaller experiment with a public dataset is in
+[bert-vs-distilbert](https://github.com/raghuls33/bert-vs-distilbert).
