@@ -1,7 +1,7 @@
 """Fine-tune one transformer model for travel destination recommendation and record accuracy per run.
 
-Reference implementation of the Core Project pipeline (see README):
-preprocessing -> tokenisation -> transformer features -> fine-tuning -> accuracy + confusion matrix.
+Sample script, written with AI assistance in November 2026. No results have been produced with it.
+Steps: preprocessing -> tokenisation -> fine-tuning -> accuracy + confusion matrix.
 
 Input CSV columns: text, label
 """
